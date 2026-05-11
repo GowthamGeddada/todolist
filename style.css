@@ -1,0 +1,162 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.app{
+    text-align: center;
+    background-color: #fef3c7;
+    position: absolute;
+    z-index: 1;
+    top: 0px;
+}
+
+.page{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #fef3c7;
+}
+
+.container{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ede6d0;   
+}
+
+.textBox{
+    width: 300px;
+    height: 30px;
+    padding: 0px 10px;
+    border: 1px solid rgb(124, 124, 124);
+    border-radius: 5px;
+    background-color: rgb(220, 218, 218);
+    color: rgb(0, 0, 0);
+}
+
+.dateBox{
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid rgb(124, 124, 124);
+    background-color: rgb(220, 218, 218);
+    padding: 0px 5px;
+}
+
+.textBox::placeholder{
+    color: rgb(140, 140, 140);
+}
+
+.addBtn{
+    width: 80px;
+    height: 30px;
+    border: 1px solid rgb(124, 124, 124);
+    border-radius: 5px;
+    background-color: #10b981;
+    color: white;
+}
+
+.addBtn:hover{
+    background-color: #059669;
+    cursor: pointer;
+}
+
+.table{
+    width: 100%;
+    border-color: #d8ccae;
+    border-style: solid;
+    border-width:5px 5px 2px 5px;
+}
+
+.todoCard{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    border-color: #d8ccae;
+    border-style: solid;
+    border-width:0px 0px 3px 0px;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.todoInfo{
+    display: flex;
+    flex-direction: column;
+}
+
+.taskText{
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.dateText{
+    color: rgb(85, 85, 85);
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.btnContainer{
+    display: flex;
+    gap: 10px;
+}
+
+.deleteBtn,.editBtn{
+    padding: 0px 15px;
+    border-radius: 5px;
+    width: 100%;
+    height: 30px;
+    border: none;
+    display: block;
+    cursor: pointer;
+    color: white;
+}
+
+.deleteBtn{
+    background-color: #f05656;
+}
+
+.editBtn{
+    background-color: #74a7f8;
+}
+
+.deleteBtn:hover{
+    background-color: #ee3535;
+}
+
+.editBtn:hover{
+    background-color: #4b8df8;
+}
+
+@media(max-width:600px){
+    .form{
+        flex-direction: column;
+        width: 100%;
+    }
+    .textBox,.dateBox,.addBtn{
+        width: 100%;
+    }
+    .container{
+        width: 95%;
+    }
+}
+
+@media(max-width:600px){
+    .todoCard{
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .btnContainer{
+        margin-top: 10px;
+        width: 100%;
+        flex-direction: column;
+        gap: 2px;
+    }
+}
